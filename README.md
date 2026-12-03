@@ -1,15 +1,23 @@
-# Cinder Grand Prix
+# makefun-racing-game-2026
 
-An original top-down racing game, built for make.fun's **best-racing-game-20261202-2000**
-bounty. No libraries, no network requests, no borrowed art, music, tracks or names —
-every line, pixel and sound is made here.
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/rinoillahi10/makefun-racing-game-2026/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/rinoillahi10/makefun-racing-game-2026/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
-## Play
+Cinder Grand Prix is a top-down 2D racing game with 3 circuits, 3 cars, and 3 AI rivals.
+
+## Run it
 
 ```sh
 node serve.ts
 # open http://localhost:8080
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
+
+## Play
 
 Pick one of three circuits and one of three cars, then race 3 laps against
 three rivals.
